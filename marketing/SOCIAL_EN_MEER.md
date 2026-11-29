@@ -2210,3 +2210,24 @@ Daarna terug naar de VS-staatsverenigingen die nog niet in dit bestand stonden:
   controleren). iOS-beschikbaarheid buiten NL/IN/US/CA wacht nog op Ed.
 
 Social (periodieke check 28 november 2026): niet bekeken in deze run. Geen nieuwe post.
+
+### Nieuwe vondst (29 november 2026) — HSRT (Hawaii Society of Radiologic Technologists) ✅ gemaild
+Kandidaten uit de vorige run eerst afgestreept: Tennessee en Kansas vielen al op 17 oktober af (geen algemeen adres /
+SEO-blog). Daarna de ASRT-affiliatelijst (asrt.org → affiliate websites) nagelopen op staten die nog niet in dit bestand
+stonden:
+- [x] **HSRT** (hawaiisrt.org, ASRT-affiliate; CE-lezingen, webinars en een gezamenlijke workshop met Alaska): de eigen
+  contactpagina (index_php/contact-us/) noemt **support@hawaiisrt.org** (Cloudflare-versleuteld, gedecodeerd) naast een
+  webformulier. Geen vendor-/advertentiebeleid, zelfpromotie- of AI-verbod gevonden. Gemaild op 29 november 2026 via
+  het SMTP-script. **Eerste contact.** Inhoud: CT/MR/röntgen/echo, cine player, Window/Level-presets, series
+  navigator, frame-export, voorbeeldbestanden, geen account en offline, niet diagnostisch, App Store (US, gecontroleerd
+  via de iTunes-lookup, v2.1) + Google Play, "not a paid promotion, a sponsorship or an advertising request", met
+  afmeldregel. Geen "measurements" genoemd (issue #4). Geen flyer (vereniging). Niet nogmaals mailen zonder reactie.
+  Let op: de site oogt deels verouderd (bestuur 2023, workshop januari 2025) — een bounce of geen reactie is mogelijk.
+- **ALSRT** (Alabama, member.alsrt.org) ⚠️: gaf deze run een 503 → volgende run opnieuw proberen.
+- **LSRT** (Louisiana, lsrt.net) ⚠️: geen e-mailadres op de site (contact-/directorypagina's 404/500); commerciële
+  vermelding loopt via een sponsorpagina → overgeslagen.
+- **NMSRT** (memberplanet, 403) en **NDSRT** (403) niet bereikbaar → overgeslagen.
+- Kandidaten voor een volgende run, max. 1 per run: ALSRT (opnieuw proberen), AKSRT (aksrt.com, adres en regels nog
+  controleren). iOS-beschikbaarheid buiten NL/IN/US/CA wacht nog op Ed.
+
+Social (periodieke check 29 november 2026): niet bekeken in deze run. Geen nieuwe post.
