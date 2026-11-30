@@ -2253,3 +2253,7 @@ Montana (mtsrt.org: alleen een gmail-adres, site-tekst generiek), Idaho/Arizona/
   sonografie-/nucleaire opleidingen). iOS-beschikbaarheid buiten NL/IN/US/CA wacht nog op Ed.
 
 Social (periodieke check 30 november 2026): niet bekeken in deze run. Geen nieuwe post.
+- Nagekomen (30 november 2026, tweede ronde): **NvSRT** (Nevada) ⚠️: de contactpagina heeft alleen een webformulier
+  met reCAPTCHA. Het enige e-mailadres is van het Nevada Radiation Control Program (een overheidsdienst, niet van de
+  vereniging) → niet gemaild. Volgende run: ALSRT opnieuw proberen, of overstappen op een nieuwe hoek (Amerikaanse
+  sonografie- en nucleaire opleidingen).
