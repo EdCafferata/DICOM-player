@@ -2231,3 +2231,25 @@ stonden:
   controleren). iOS-beschikbaarheid buiten NL/IN/US/CA wacht nog op Ed.
 
 Social (periodieke check 29 november 2026): niet bekeken in deze run. Geen nieuwe post.
+
+### Nieuwe vondst (30 november 2026) — Iowa SRT (Iowa Society of Radiologic Technologists) ✅ gemaild
+Kandidaten uit de vorige run eerst nagelopen: **ALSRT** (Alabama) gaf opnieuw een 503 → overgeslagen. **AKSRT**
+(Alaska, aksrt.com) ⚠️: alleen een webformulier op de contactpagina, geen e-mailadres; site oogt verouderd (laatste
+conferentie 2024) → niet gemaild. Daarna nieuwe staten geprobeerd: Nevada (nvsrt.org: geen adres op de homepage),
+Montana (mtsrt.org: alleen een gmail-adres, site-tekst generiek), Idaho/Arizona/Utah/Wyoming/New Mexico/Oklahoma
+(domeinen onbereikbaar).
+- [x] **Iowa SRT** (isrt.org, ASRT-affiliate, opgericht 1949; 86e jaarconferentie + Student Educator Seminar op 15-16
+  april 2027 in Ankeny, nieuwsbrief *Hawkeye Static*, pagina's "Student Resources" en "Iowa Schools"): de eigen
+  contactpagina (isrt.org/contact-us/) noemt **ISRT1949@gmail.com** voor "all other general inquiries" (lidmaatschap
+  gaat via een apart adres, niet gebruikt). Er zijn betaalde websitesponsorpakketten (Platinum t/m Bronze), bewust niet
+  gebruikt. Geen zelfpromotie- of AI-verbod gevonden. Gemaild op 30 november 2026 via het SMTP-script, met de vraag
+  het in Hawkeye Static of bij de Student Resources te noemen of door te sturen naar de nieuwsbriefredactie. **Eerste
+  contact.** Inhoud: CT/MR/röntgen/echo, cine player, series navigator, Window/Level-presets, frame-export,
+  voorbeeldstudies, geen account/reclame en offline, niet diagnostisch, App Store (US, v2.1 gecontroleerd via de
+  iTunes-lookup) + Google Play, "not a paid promotion, a sponsorship or an advertising request", met afmeldregel. Geen
+  "measurements" genoemd (issue #4). Geen flyer (vereniging). Niet nogmaals mailen zonder reactie.
+- Kandidaten voor een volgende run, max. 1 per run: Nevada (nvsrt.org/contact-us nog nalopen), ALSRT (opnieuw
+  proberen). De VS-staatsverenigingen raken op; overweeg daarna een andere hoek (bv. Amerikaanse
+  sonografie-/nucleaire opleidingen). iOS-beschikbaarheid buiten NL/IN/US/CA wacht nog op Ed.
+
+Social (periodieke check 30 november 2026): niet bekeken in deze run. Geen nieuwe post.
