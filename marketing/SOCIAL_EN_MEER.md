@@ -2257,3 +2257,16 @@ Social (periodieke check 30 november 2026): niet bekeken in deze run. Geen nieuw
   met reCAPTCHA. Het enige e-mailadres is van het Nevada Radiation Control Program (een overheidsdienst, niet van de
   vereniging) → niet gemaild. Volgende run: ALSRT opnieuw proberen, of overstappen op een nieuwe hoek (Amerikaanse
   sonografie- en nucleaire opleidingen).
+
+### Nieuwe hoek (1 december 2026) — Amerikaanse sonografieverenigingen: North Carolina Ultrasound Society (NCUS) 🟡 klaar, nog niet gemaild
+- [ ] **NCUS** (ncus.org, sinds 1980, sonografen én sonografiestudenten; twee CME-symposia per jaar, in-person Spring
+  Symposium 9-10 april 2027 in Charlotte; nieuwsbrief, pagina "Educational Resources", studentenpagina's Mentors/Quiz
+  Bowl/Scientific Exhibits). Contact in de footer: **centraloffice@ncus.org** (de mailto-link wijst soms naar
+  ncus.centraloffice@gmail.com; gebruik het eigen domeinadres). Exhibitor-/sponsor- en "Virtual Vendor"-pakketten zijn
+  betaald → bewust niet gebruiken. Geen zelfpromotie- of AI-verbod gevonden. Invalshoek: gratis studie-/oefentool voor
+  sonografiestudenten (echo-cine-loops, series navigator, Window/Level, voorbeeldstudies), vraag om vermelding bij
+  Educational Resources of in de nieuwsbrief. Niet diagnostisch, App Store (US) + Google Play, "not a paid promotion",
+  afmeldregel; geen "measurements" noemen (issue #4); geen flyer (vereniging).
+  **Niet verstuurd op 1 december:** de run liep over zijn tijdslimiet (sessie lag stil) → volgende run versturen.
+- Vervolgkandidaat in dezelfde hoek: South Central Wisconsin Ultrasound Society (regionaal, scwusmadison@gmail.com;
+  regels nog niet gecontroleerd).
