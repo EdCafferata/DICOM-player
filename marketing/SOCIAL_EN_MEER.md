@@ -2258,8 +2258,8 @@ Social (periodieke check 30 november 2026): niet bekeken in deze run. Geen nieuw
   vereniging) → niet gemaild. Volgende run: ALSRT opnieuw proberen, of overstappen op een nieuwe hoek (Amerikaanse
   sonografie- en nucleaire opleidingen).
 
-### Nieuwe hoek (1 december 2026) — Amerikaanse sonografieverenigingen: North Carolina Ultrasound Society (NCUS) 🟡 klaar, nog niet gemaild
-- [ ] **NCUS** (ncus.org, sinds 1980, sonografen én sonografiestudenten; twee CME-symposia per jaar, in-person Spring
+### Nieuwe hoek (1 december 2026) — Amerikaanse sonografieverenigingen: North Carolina Ultrasound Society (NCUS) ✅ gemaild
+- [x] **NCUS** (ncus.org, sinds 1980, sonografen én sonografiestudenten; twee CME-symposia per jaar, in-person Spring
   Symposium 9-10 april 2027 in Charlotte; nieuwsbrief, pagina "Educational Resources", studentenpagina's Mentors/Quiz
   Bowl/Scientific Exhibits). Contact in de footer: **centraloffice@ncus.org** (de mailto-link wijst soms naar
   ncus.centraloffice@gmail.com; gebruik het eigen domeinadres). Exhibitor-/sponsor- en "Virtual Vendor"-pakketten zijn
@@ -2267,6 +2267,10 @@ Social (periodieke check 30 november 2026): niet bekeken in deze run. Geen nieuw
   sonografiestudenten (echo-cine-loops, series navigator, Window/Level, voorbeeldstudies), vraag om vermelding bij
   Educational Resources of in de nieuwsbrief. Niet diagnostisch, App Store (US) + Google Play, "not a paid promotion",
   afmeldregel; geen "measurements" noemen (issue #4); geen flyer (vereniging).
-  **Niet verstuurd op 1 december:** de run liep over zijn tijdslimiet (sessie lag stil) → volgende run versturen.
+  **Gemaild op 2 december 2026** via het SMTP-script naar centraloffice@ncus.org (onderwerp "A free DICOM study tool
+  for sonography students"). **Eerste contact.** Niet nogmaals mailen zonder reactie.
 - Vervolgkandidaat in dezelfde hoek: South Central Wisconsin Ultrasound Society (regionaal, scwusmadison@gmail.com;
   regels nog niet gecontroleerd).
+
+Run 2 december 2026: alleen NCUS verstuurd (zie hierboven). Volgende run: South Central Wisconsin Ultrasound Society
+(regels nog controleren) of een andere sonografievereniging. Social: niet bekeken in deze run, geen nieuwe post.
