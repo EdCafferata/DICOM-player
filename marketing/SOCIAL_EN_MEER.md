@@ -2274,3 +2274,23 @@ Social (periodieke check 30 november 2026): niet bekeken in deze run. Geen nieuw
 
 Run 2 december 2026: alleen NCUS verstuurd (zie hierboven). Volgende run: South Central Wisconsin Ultrasound Society
 (regels nog controleren) of een andere sonografievereniging. Social: niet bekeken in deze run, geen nieuwe post.
+
+### Run 4 december 2026 — South Central Wisconsin Ultrasound Society (SCWUS) ✅ gemaild
+- [x] **SCWUS** (sites.google.com/site/scwusmadison, regionale sonografievereniging rond Madison; sonografen en
+  sonografiestudenten, studentlidmaatschap gratis; 6 virtuele CME-avonden per jaar, 12 SDMS Category A-credits; pagina's
+  "Student Hub", "Sonography Information" en "Previous Newsletters"; site bijgewerkt 11 november 2026, volgende meeting
+  8 februari 2027). De homepage nodigt uit om te mailen naar **scwusmadison@gmail.com** "with questions or comments" (enige
+  adres). Geen sponsor-/vendorpakketten, zelfpromotie- of AI-verbod gevonden; geen betaald kanaal. Gemaild op 4 december
+  2026 via het SMTP-script (onderwerp "A free DICOM study tool for sonography students"). **Eerste contact.** Inhoud:
+  cine player voor echo-loops, series navigator, Window/Level-presets, frame-export, voorbeeldstudies, geen account/reclame
+  en offline, niet diagnostisch, App Store (US, v2.2 gecontroleerd via de iTunes-lookup) + Google Play, vraag om vermelding
+  op de Student Hub/Sonography Information-pagina of in de nieuwsbrief, "not a paid promotion, a sponsorship or an
+  advertising request", met afmeldregel. Geen "measurements" genoemd (issue #4). Geen flyer (vereniging). Niet nogmaals
+  mailen zonder reactie.
+- Volgende kandidaat in dezelfde hoek: de ASE-lijst met lokale echografieverenigingen (asecho.org/local-societies)
+  nalopen, bv. Alaska State Ultrasound Society (AKSUS); en de Pennsylvania Association for Sonographers (opgericht
+  februari 2025, studentenwebinars). Adres en regels nog controleren.
+
+Run 4 december 2026: alleen SCWUS verstuurd. De sessie lag uren stil (start 14:32, mail pas om 20:22), dus de run is
+daarna afgebroken. Social: niet bekeken, geen nieuwe post.
+
