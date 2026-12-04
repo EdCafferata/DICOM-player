@@ -1,21 +1,13 @@
 # Security Policy
 
-## Supported Versions
+## Kwetsbaarheden melden
+Meld beveiligingsproblemen **niet** via publieke GitHub issues.
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+Stuur een e-mail naar: **edcafferata@icloud.com**
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+Vermeld:
+- Beschrijving van het probleem
+- Stappen om het te reproduceren
+- Mogelijke impact
 
-## Reporting a Vulnerability
-
-Use this section to tell people how to report a vulnerability.
-
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+Wij streven ernaar binnen 48 uur te reageren.
