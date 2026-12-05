@@ -1,0 +1,8 @@
+Un diseño totalmente nuevo y mucho más:
+• Pestañas: Exploraciones, Aprender y Acerca de
+• Mide distancias en mm
+• Invierte el contraste y consulta los datos en un solo lugar
+• Miniaturas de cada exploración
+• En iPad: lista y visor lado a lado
+• Nueva sección sobre Window/Level y tipos de exploración
+• Ahora en 12 idiomas

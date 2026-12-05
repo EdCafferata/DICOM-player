@@ -1,0 +1,1 @@
+mri,ct,scan,xray,x-ray,radiology,radiographer,ultrasound,sonography,pacs,dcm,cine,imaging,patient

@@ -1,0 +1,33 @@
+Dicom Viewer lets you view DICOM medical images — X-ray, CT, MRI, angiography and ultrasound — directly on your iPhone or iPad. No account, no cloud upload, no PACS connection required: your images never leave your device.
+
+Got your scans on a CD or USB stick from the hospital? Received a study by email or AirDrop? Open the files in Dicom Viewer and view them instantly, in a clean interface designed for medical images.
+
+VIEWER
+• Full-screen viewer with pinch to zoom, drag to pan, double-tap to reset
+• Cine player — play multi-frame studies as a smooth video loop
+• Window/Level presets for Abdomen, Lung, Bone and Brain
+• Invert contrast with one tap
+• Measure distances in mm using the pixel spacing stored in the file
+• Series navigator — slices automatically grouped by series
+
+FILES
+• Open DICOM files (.dcm) from the Files app, AirDrop, email or any other app
+• Thumbnails of every scan, recently opened files for quick access
+• Export any frame as PNG or JPEG to share or archive
+• On iPad: your scan list and the viewer side by side
+
+LEARN
+• Short, clear explanations of Window/Level and the different types of scans (CT, MRI, angiography, ultrasound, X-ray, mammography)
+• Three sample studies of the coronary arteries to explore right away
+
+WHO IS IT FOR
+• Patients who want to view their own scans from a CD, USB stick or download
+• Medical students and residents reviewing study material
+• Radiographers, radiologists and veterinarians who need a quick viewer on the go
+
+PRIVACY FIRST
+Everything runs on your device. Dicom Viewer collects no data, requires no account and uploads nothing. Available in 12 languages.
+
+Dicom Viewer is free and open source. If you find it useful, you can support development with an optional tip.
+
+Note: Dicom Viewer is intended for viewing and education. It is not a certified medical device and should not be used for clinical diagnosis.

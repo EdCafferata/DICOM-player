@@ -1,0 +1,24 @@
+Con Dicom Viewer puedes ver imágenes médicas DICOM — radiografía, TAC, RM, angiografía y ultrasonido — directamente en tu iPhone o iPad. Sin cuenta, sin subir nada a la nube y sin conexión PACS: tus imágenes nunca salen de tu dispositivo.
+
+VISOR
+• Pantalla completa con zoom, desplazamiento y restablecer con doble toque
+• Reproductor cine para estudios con varias imágenes
+• Ajustes de Window/Level: Abdomen, Pulmón, Hueso y Cerebro
+• Invierte el contraste con un toque
+• Mide distancias en mm con el espaciado de píxeles del archivo
+• Series agrupadas automáticamente
+
+ARCHIVOS
+• Abre archivos DICOM (.dcm) desde Archivos, AirDrop, Mail u otras apps
+• Miniaturas y archivos recientes
+• Exporta cualquier imagen como PNG o JPEG
+• En iPad: lista y visor lado a lado
+
+APRENDER
+• Explicaciones breves sobre Window/Level y los tipos de exploración
+• Tres estudios de ejemplo de las arterias coronarias
+
+PRIVACIDAD ANTE TODO
+Todo funciona en tu dispositivo. Dicom Viewer no recopila datos ni sube nada. Gratis y de código abierto, con propina opcional.
+
+Nota: Dicom Viewer está pensado para visualizar y aprender. No es un dispositivo médico certificado y no debe usarse para el diagnóstico clínico.
