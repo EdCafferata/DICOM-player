@@ -2294,3 +2294,23 @@ Run 2 december 2026: alleen NCUS verstuurd (zie hierboven). Volgende run: South 
 Run 4 december 2026: alleen SCWUS verstuurd. De sessie lag uren stil (start 14:32, mail pas om 20:22), dus de run is
 daarna afgebroken. Social: niet bekeken, geen nieuwe post.
 
+
+### Run 5 december 2026 — Alaska State Ultrasound Society (AKSUS) ✅ gemaild
+- [x] **AKSUS** (aksus.org, op de ASE-lijst met lokale verenigingen; sonografen in Alaska). Menu "Students" met "Just For
+  Students", "Student Grant" en "Ultrasound Schools"; onder Resources staan onder meer Newsletter, Case Studies en Links.
+  De contactpagina noemt **aksus@sonoalaska.org** (kop "Membership", ook het adres achter de e-maillink op de ASE-lijst),
+  daarnaast het adres van de voorzitter (niet gebruikt). Geen vendor-/sponsorpakketten, zelfpromotie- of AI-verbod
+  gevonden; geen betaald kanaal. Gemaild op 5 december 2026 via het SMTP-script (onderwerp "A free DICOM study tool for
+  sonography students"). **Eerste contact.** Inhoud: cine player voor echo-loops, series navigator, Window/Level-presets,
+  frame-export, voorbeeldstudies, geen account/reclame en offline, niet diagnostisch, App Store (US, v2.2 gecontroleerd
+  via de iTunes-lookup) + Google Play, vraag om vermelding op de studentenpagina, bij Links of in de nieuwsbrief, "not a
+  paid promotion, a sponsorship or an advertising request", met afmeldregel. Geen flyer (vereniging). Niet nogmaals
+  mailen zonder reactie.
+- **Pennsylvania Association for Sonographers (SonoPA)** ⚠️ (sonopa.org, pasonline@sonopa.org): zichtbaarheid voor
+  bedrijven loopt via betaalde sponsorpakketten ($50–$150: logo op de site, advertentie op social, vendortafel). Betaald
+  kanaal voor vendors → niet gemaild.
+- Volgende kandidaat: verder op de ASE-lijst (asecho.org/local-societies) met een vereniging zonder betaalde
+  vendorpakketten.
+
+Run 5 december 2026: AKSUS verstuurd (Dicom Viewer) en de Duski 1.5-update naar iCulture (zie duski-repo). Social:
+niet bekeken in deze run, geen nieuwe post.
