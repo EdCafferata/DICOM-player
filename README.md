@@ -2,15 +2,15 @@
 
 🔒 Laatste security check: 2026-12-05 21:01 CET
 
-[![App Store](https://img.shields.io/badge/App_Store-v2.1-blue?logo=apple)](https://apps.apple.com/nl/app/dicom-viewer-by-the-it-crowd/id1483496527)
+[![App Store](https://img.shields.io/badge/App_Store-v2.2-blue?logo=apple)](https://apps.apple.com/nl/app/dicom-viewer-by-the-it-crowd/id1483496527)
 [![Platform](https://img.shields.io/badge/iOS-16.0%2B-lightgrey?logo=apple)](https://apps.apple.com/nl/app/dicom-viewer-by-the-it-crowd/id1483496527)
 [![Licentie](https://img.shields.io/badge/licentie-GPL--3.0-green)](LICENSE)
 
 **Dicom Viewer** is een native iOS-app (SwiftUI) waarmee je DICOM-bestanden — medische beelden van bijvoorbeeld röntgen, CT, MRI en echografie — direct op je iPhone of iPad bekijkt.
 
-📲 **[Download in de App Store (NL)](https://apps.apple.com/nl/app/dicom-viewer-by-the-it-crowd/id1483496527)** · **[US](https://apps.apple.com/us/app/dicom-viewer-by-the-it-crowd/id1483496527)** — versie 2.1 is live sinds 1 juli 2026. 🟢 Beschikbaar in het Nederlands en Engels.
+📲 **[Download in de App Store (NL)](https://apps.apple.com/nl/app/dicom-viewer-by-the-it-crowd/id1483496527)** · **[US](https://apps.apple.com/us/app/dicom-viewer-by-the-it-crowd/id1483496527)** — versie 2.2 is live sinds 1 december 2026. 🟢 Beschikbaar in 12 talen (Nederlands, Engels, Frans, Duits, Hindi, Italiaans, Japans, Koreaans, Portugees, Russisch, Chinees, Spaans).
 
-## Functies (v2.1)
+## Functies (v2.2)
 
 - 🩻 **Eigen DICOM-parser** — leest het DICOM-binairformaat zonder externe dependencies
 - 🖼️ **Fullscreen viewer** — pinch/zoom, slepen en dubbeltikken om te resetten
@@ -23,12 +23,14 @@
 - 📂 **Open-in ondersteuning** — open bestanden vanuit de Bestanden-app, AirDrop of e-mail
 - ☕ **Tip Jar** — steun de ontwikkelaar optioneel met een kleine bijdrage
 
-## Binnenkort
+### Nieuw in v2.2
 
-Nog open op de backlog:
-
-- 📏 Measurements — afstand meten in mm op het beeld ([#4](https://github.com/EdCafferata/DICOM-player/issues/4))
-- 📱 iPad split-view layout — bestandslijst en viewer naast elkaar ([#7](https://github.com/EdCafferata/DICOM-player/issues/7))
+- ✨ **Nieuwe look** — donkere glass-style UI met tabbladen Scans · Learn · About
+- 🖼️ **Thumbnails per scan** en korte titels voor de voorbeeldstudies
+- 🔄 **Invert contrast** op het beeld
+- 📏 **Meten in mm** — afstand meten op het beeld via Pixel Spacing ([#4](https://github.com/EdCafferata/DICOM-player/issues/4))
+- 📱 **iPad split-view** — bestandslijst en viewer naast elkaar ([#7](https://github.com/EdCafferata/DICOM-player/issues/7))
+- 🌍 **12 talen** — NL, EN, FR, DE, HI, IT, JA, KO, PT, RU, ZH, ES
 
 ## Vereisten
 
