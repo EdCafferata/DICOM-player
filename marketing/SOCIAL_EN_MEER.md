@@ -2314,3 +2314,23 @@ daarna afgebroken. Social: niet bekeken, geen nieuwe post.
 
 Run 5 december 2026: AKSUS verstuurd (Dicom Viewer) en de Duski 1.5-update naar iCulture (zie duski-repo). Social:
 niet bekeken in deze run, geen nieuwe post.
+
+### Run 6 december 2026 — Greater Kansas City Society of Ultrasonographers (GKCSU) ✅ gemaild
+- [x] **GKCSU** (gkcsu.org, op de ASE-lijst met lokale verenigingen; non-profit voor echografie-onderwijs in Kansas City,
+  tot 12 Category A-CME-punten per jaar, studentlidmaatschap $10; nieuwsbrief "Soundwaves", volgende meeting februari 2027
+  via Zoom). Het "Email Us"-tabblad is alleen een formulier; de Soundwaves-pagina noemt het adres van de secretaris
+  **smitheransono@gmail.com**. De Sponsors-pagina toont meetingsponsors (Philips, GE, Mindray e.d.) zonder prijzen; daar
+  niets mee gedaan. Geen zelfpromotie- of AI-verbod gevonden. Gemaild op 6 december 2026 via het SMTP-script (onderwerp
+  "A free DICOM study tool for sonography students"). **Eerste contact.** Inhoud: cine player voor echo-loops, series
+  navigator, Window/Level-presets, frame-export, voorbeeldstudies, geen account/reclame en offline, niet diagnostisch,
+  App Store (US, v2.2 gecontroleerd via de iTunes-lookup) + Google Play, vraag om vermelding in Soundwaves of bij de
+  onderwijslinks, "not a paid promotion, a sponsorship or an advertising request", met afmeldregel. Geen flyer
+  (vereniging). Niet nogmaals mailen zonder reactie.
+- **Bay Area Society for Echocardiography** ⚠️: domein bayareasocietyofecho.com resolvet niet (DNS) → niet gemaild.
+- **St. Louis Metro Area Sonographers (SLMAS)** ⚠️: geen leesbaar e-mailadres (alleen contactformulier en een verborgen
+  adres), geen studentenpagina, inhoud deels verouderd → overgeslagen.
+- Volgende kandidaat op de ASE-lijst: Midwest Cardiac Sonographers Society, Three Rivers Echo Society of Charlotte Society
+  of Echocardiography (adres en regels nog controleren).
+
+Run 6 december 2026: GKCSU verstuurd (Dicom Viewer) en de Duski 1.5-update naar iPhoned (zie duski-repo). Social: niet
+bekeken in deze run, geen nieuwe post.
