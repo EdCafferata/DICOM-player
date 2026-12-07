@@ -1,1 +1,1 @@
-mri,ct,scan,xray,x-ray,radiology,radiographer,ultrasound,sonography,pacs,dcm,cine,imaging,patient
+scan,radiology,radiographer,ultrasound,sonography,pacs,dcm,cine,imaging,patient,nifti,mammography

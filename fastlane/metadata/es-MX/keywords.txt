@@ -1,1 +1,1 @@
-resonancia,tomografía,tac,rayos x,radiología,ultrasonido,dicom,pacs,dcm,cine,paciente,veterinario
+resonancia,tomografía,radiología,ultrasonido,dicom,pacs,dcm,cine,paciente,veterinario,mamografía
