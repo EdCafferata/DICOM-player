@@ -2334,3 +2334,19 @@ niet bekeken in deze run, geen nieuwe post.
 
 Run 6 december 2026: GKCSU verstuurd (Dicom Viewer) en de Duski 1.5-update naar iPhoned (zie duski-repo). Social: niet
 bekeken in deze run, geen nieuwe post.
+
+### Run 7 december 2026 — Midwest Cardiac Sonographers Society (MCSS) ✅ gemaild
+- [x] **MCSS** (midwestecho.org, Missouri, op de ASE-lijst met lokale verenigingen; onderwijs, symposia en mentorschap voor
+  cardiac sonographers, ook voor studenten). Het adres **secretary.midwestecho@outlook.com** staat zowel in de ASE-directory
+  als op de About-pagina ("general inquires"). Geen zelfpromotie- of AI-verbod gevonden. Gemaild op 7 december 2026 via het
+  SMTP-script (onderwerp "A free DICOM study tool for cardiac sonography students"). **Eerste contact.** Inhoud: cine player
+  voor echo-loops, series navigator, Window/Level-presets, frame-export, voorbeeldstudies, geen account/reclame en offline,
+  niet diagnostisch, App Store (US, v2.2 gecontroleerd via de iTunes-lookup) + Google Play, vraag om vermelding in de
+  ledenupdates, de Facebook-groep of bij de onderwijsbronnen, "not a paid promotion, a sponsorship or an advertising
+  request", met afmeldregel. Geen flyer (vereniging). Niet nogmaals mailen zonder reactie.
+- Volgende kandidaten (ASE-lijst): **Three Rivers Echo Society** (Pennsylvania, threeriversecho@gmail.com, regels op
+  threeriversecho.org nog controleren) en **Charlotte Society of Echocardiography** (geen e-mail in de ASE-lijst; alleen
+  website/Facebook/LinkedIn, adres nog zoeken).
+
+Run 7 december 2026: MCSS verstuurd (Dicom Viewer) en de Duski 1.5-update naar iCreate (zie duski-repo). Social: niet
+bekeken in deze run, geen nieuwe post.
