@@ -2371,3 +2371,13 @@ bekeken in deze run, geen nieuwe post.
 Run 8 december 2026: Three Rivers Echo Society verstuurd (Dicom Viewer) en de Duski 1.5-update naar Emerce (zie duski-repo).
 Social: niet bekeken in deze run, geen nieuwe post. De sessie lag uren stil, dus de tijdslimiet was overschreden; geen
 verdere items opgepakt.
+
+### Run 8 december 2026 (vervolg) — South Carolina Society of Echocardiography (SCSE) ✅ gemaild
+- [x] **SCSE** (scsecho.org, op de ASE-lijst). Het adres **scsechosociety@gmail.com** staat op de contactpagina ("welcomes
+  your inquiries and feedback") en in de ASE-directory. Ze hebben een "Vendors"-winkel (betaalde exposantenplekken), maar
+  daar vragen we niet om. Geen zelfpromotie- of AI-verbod gevonden. Gemaild op 8 december 2026 via het SMTP-script
+  (onderwerp "A free DICOM study tool for echo students and sonographers"). **Eerste contact.** Inhoud gelijk aan de mail
+  aan Three Rivers, met een vraag om vermelding op de Resources-pagina, Facebook of LinkedIn. Geen flyer (vereniging).
+  Niet nogmaals mailen zonder reactie.
+- De site van de New England Society (nesocietyofecho.com) laadde niet, dus de regels zijn nog niet gecontroleerd. Volgende
+  kandidaten blijven: San Diego, Denver, New England, Capital Area NY, NOCIA en TEAM Milwaukee.
