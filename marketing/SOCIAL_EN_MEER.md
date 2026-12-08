@@ -2350,3 +2350,24 @@ bekeken in deze run, geen nieuwe post.
 
 Run 7 december 2026: MCSS verstuurd (Dicom Viewer) en de Duski 1.5-update naar iCreate (zie duski-repo). Social: niet
 bekeken in deze run, geen nieuwe post.
+
+### Run 8 december 2026 — Three Rivers Echo Society ✅ gemaild
+- [x] **Three Rivers Echo Society** (threeriversecho.org, Pennsylvania, op de ASE-lijst met lokale verenigingen; door leden
+  gerunde vereniging voor cardiovasculaire echografie, jaarlijkse bijeenkomsten met exposanten). Het adres
+  **threeriversecho@gmail.com** staat in de ASE-directory en op de homepage ("Contact Us"). Geen zelfpromotie- of AI-verbod
+  gevonden. Gemaild op 8 december 2026 via het SMTP-script (onderwerp "A free DICOM study tool for echo students and
+  sonographers"). **Eerste contact.** Inhoud zoals bij MCSS: cine player voor echo-loops, series navigator,
+  Window/Level-presets, frame-export, voorbeeldstudies, geen account/reclame en offline, niet diagnostisch, App Store (US,
+  v2.2 gecontroleerd via de iTunes-lookup) + Google Play, vraag om vermelding in een ledenupdate, op Facebook of bij de
+  leermiddelen, "not a paid promotion, a sponsorship or an advertising request", met afmeldregel. Geen flyer (vereniging).
+  Niet nogmaals mailen zonder reactie.
+- Vervolgkandidaten van de ASE-lijst die nog niet gemaild zijn, met adres uit de directory (regels per site nog controleren):
+  San Diego Society of Echocardiography (sandiegosocietyofecho@gmail.com), Denver Echo Society (dnvrechosociety@gmail.com),
+  New England Society of Echocardiography (info@nesocietyofecho.com), Capital Area Society of Echocardiography, NY
+  (capnyecho@gmail.com), North Ohio Cardiac Imaging Association (nociaboard@gmail.com), South Carolina Society of
+  Echocardiography (scsechosociety@gmail.com), TEAM Milwaukee (teamechomke@gmail.com). Het CTSE-adres in de directory is
+  een persoonlijk werkadres bij een ziekenhuis, dus overslaan. Charlotte Society: nog steeds geen e-mailadres.
+
+Run 8 december 2026: Three Rivers Echo Society verstuurd (Dicom Viewer) en de Duski 1.5-update naar Emerce (zie duski-repo).
+Social: niet bekeken in deze run, geen nieuwe post. De sessie lag uren stil, dus de tijdslimiet was overschreden; geen
+verdere items opgepakt.
