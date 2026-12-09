@@ -2381,3 +2381,13 @@ verdere items opgepakt.
   Niet nogmaals mailen zonder reactie.
 - De site van de New England Society (nesocietyofecho.com) laadde niet, dus de regels zijn nog niet gecontroleerd. Volgende
   kandidaten blijven: San Diego, Denver, New England, Capital Area NY, NOCIA en TEAM Milwaukee.
+
+### Run 9 december 2026 — geen mail (tijdslimiet)
+- Klaar om te mailen, maar niet verstuurd: **San Diego Society of Echocardiography** (sandiegosocietyofecho@gmail.com) en
+  **Denver Echo Society** (dnvrechosociety@gmail.com). Beide adressen zijn op 9 december opnieuw gecontroleerd in de
+  ASE-directory (asecho.org/practice-clinical-resources/local-societies/). Geen eigen site met regels gevonden: San Diego
+  linkt naar een site/Facebook, Denver heeft alleen een e-mailadres. Gebruik dezelfde inhoud als de mail aan SCSE/Three
+  Rivers (App Store US v2.2 gecontroleerd op 9 december + Google Play). Geen flyer (vereniging).
+- NOCIA heet volledig "Northern Ohio Cardiac Imaging Association". Er is geen eigen domein gevonden, alleen Facebook en
+  nociaboard@gmail.com.
+- De sessie lag ruim 12 uur stil, dus de tijdslimiet was overschreden. Niets verstuurd. Social: niet bekeken.
