@@ -2391,3 +2391,18 @@ verdere items opgepakt.
 - NOCIA heet volledig "Northern Ohio Cardiac Imaging Association". Er is geen eigen domein gevonden, alleen Facebook en
   nociaboard@gmail.com.
 - De sessie lag ruim 12 uur stil, dus de tijdslimiet was overschreden. Niets verstuurd. Social: niet bekeken.
+
+### Run 10 december 2026 — San Diego + Denver ✅ gemaild
+- [x] **San Diego Society of Echocardiography** (sandiegosocietyofecho@gmail.com, adres uit de ASE-directory, op 9 december
+  gecontroleerd). Gemaild op 10 december 2026 via het SMTP-script (onderwerp "A free DICOM study tool for echo students and
+  sonographers"). **Eerste contact.** Inhoud zoals bij SCSE/Three Rivers: cine player voor echo-loops, series navigator,
+  Window/Level-presets, frame-export, voorbeeldstudies, geen account/reclame en offline, niet diagnostisch, App Store (US,
+  v2.2 gecontroleerd via de iTunes-lookup) + Google Play, vraag om vermelding, "not a paid promotion, a sponsorship or an
+  advertising request", met afmeldregel. Geen flyer (vereniging). Niet nogmaals mailen zonder reactie.
+- [x] **Denver Echo Society** (dnvrechosociety@gmail.com, ASE-directory). Zelfde mail, zelfde datum. **Eerste contact.**
+  Niet nogmaals mailen zonder reactie.
+- Volgende kandidaten (ASE-lijst): New England (site laadde eerder niet), Capital Area NY, NOCIA (nociaboard@gmail.com) en
+  TEAM Milwaukee.
+- Duski: alleen gezocht, niets verstuurd. Lucie's List (VS-babysite, managing editor neemt productvragen aan) is kandidaat;
+  het adres staat niet in de zoekresultaten, eerst lucieslist.com/about-us/ lezen. Kidsproof valt af (gaat over uitjes).
+  De browser-call bleef ruim een dag hangen, dus de run is op 11 december na de tijdslimiet afgerond. Social: niet bekeken.
