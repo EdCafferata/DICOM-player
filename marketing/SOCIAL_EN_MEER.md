@@ -2406,3 +2406,17 @@ verdere items opgepakt.
 - Duski: alleen gezocht, niets verstuurd. Lucie's List (VS-babysite, managing editor neemt productvragen aan) is kandidaat;
   het adres staat niet in de zoekresultaten, eerst lucieslist.com/about-us/ lezen. Kidsproof valt af (gaat over uitjes).
   De browser-call bleef ruim een dag hangen, dus de run is op 11 december na de tijdslimiet afgerond. Social: niet bekeken.
+
+### Run 11 december 2026 — Capital Area NY + NOCIA ✅ gemaild
+- [x] **Capital Area Society of Echocardiography, NY** (capnyecho@gmail.com, adres uit de ASE-directory). Gemaild op
+  11 december 2026 via het SMTP-script (onderwerp "A free DICOM study tool for echo students and sonographers").
+  **Eerste contact.** Inhoud zoals bij San Diego/Denver: cine player voor echo-loops, series navigator, Window/Level-presets,
+  frame-export, voorbeeldstudies, geen account/reclame en offline, niet diagnostisch, App Store (US, v2.2 gecontroleerd via
+  de iTunes-lookup) + Google Play, vraag om vermelding, "not a paid promotion, a sponsorship or an advertising request", met
+  afmeldregel. Geen flyer (vereniging). Niet nogmaals mailen zonder reactie.
+- [x] **Northern Ohio Cardiac Imaging Association (NOCIA)** (nociaboard@gmail.com, ASE-directory; geen eigen domein, alleen
+  Facebook). Zelfde mail, zelfde datum. **Eerste contact.** Niet nogmaals mailen zonder reactie.
+- Volgende kandidaten (ASE-lijst): TEAM Milwaukee (teamechomke@gmail.com) en New England (info@nesocietyofecho.com, site
+  laadde eerder niet; regels eerst controleren). Daarmee is de ASE-lijst met bekende adressen zo goed als afgewerkt; daarna
+  verder zoeken (bv. SDMS-affiliates of sonografie-opleidingen).
+- Nieuwe-kanalen-zoektocht: niets bruikbaars gevonden buiten de ASE-directory. Social: niet bekeken in deze run.
