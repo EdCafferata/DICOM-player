@@ -2432,3 +2432,14 @@ verdere items opgepakt.
 - Resterend uit de ASE-lijst: alleen New England (info@nesocietyofecho.com; de site laadde eerder niet, regels eerst
   controleren). Daarna verder zoeken bij SDMS-affiliates of sonografie-opleidingen.
 - Social en Android-heruitnodiging: niet bekeken in deze run.
+
+### Run 12 december 2026 (vervolg) — New England ✅ gemaild
+- [x] **New England Society of Echocardiography** (info@nesocietyofecho.com; de site nesocietyofecho.com laadt nu wel). Een
+  vereniging van sonografisten, studenten, artsen en "industry representatives" (Maine t/m Rhode Island), met een
+  voorjaarscongres in 2027. Geen zelfpromotie- of AI-verbod gevonden. Gemaild op 12 december 2026 via het SMTP-script (zelfde
+  onderwerp en inhoud als TEAM Milwaukee, met de vraag om vermelding in de nieuwsbrief, op de resources-pagina of op het
+  voorjaarscongres). **Eerste contact.** Geen flyer (vereniging). Niet nogmaals mailen zonder reactie.
+- Daarmee is de ASE-affiliate-lijst met bekende adressen **afgewerkt**. Volgende stap: SDMS-affiliates of
+  sonografie-opleidingen.
+- De Android-heruitnodiging is gecontroleerd: in alle drie de bestanden (NL, India, VS) staat geen open item meer, dus die
+  is **klaar**.
