@@ -2420,3 +2420,15 @@ verdere items opgepakt.
   laadde eerder niet; regels eerst controleren). Daarmee is de ASE-lijst met bekende adressen zo goed als afgewerkt; daarna
   verder zoeken (bv. SDMS-affiliates of sonografie-opleidingen).
 - Nieuwe-kanalen-zoektocht: niets bruikbaars gevonden buiten de ASE-directory. Social: niet bekeken in deze run.
+
+### Run 12 december 2026 — TEAM Milwaukee ✅ gemaild
+- [x] **TEAM Milwaukee** (teamechomke@gmail.com, echo-vereniging uit de ASE-affiliate-directory). Gemaild op 12 december 2026
+  via het SMTP-script (onderwerp "A free DICOM study tool for echo students and sonographers"). **Eerste contact.** Inhoud
+  zoals bij Capital Area NY/NOCIA: cine player voor echo-loops, series navigator, Window/Level-presets, frame-export,
+  voorbeeldstudies, geen account/reclame en offline, niet diagnostisch, App Store (US, v2.2 gecontroleerd via de
+  iTunes-lookup) + Google Play, vraag om vermelding, "not a paid promotion, a sponsorship or an advertising request", met
+  afmeldregel. Geen flyer (vereniging). Een webzoekopdracht vond geen eigen site; het adres komt alleen uit de ASE-directory.
+  Niet nogmaals mailen zonder reactie.
+- Resterend uit de ASE-lijst: alleen New England (info@nesocietyofecho.com; de site laadde eerder niet, regels eerst
+  controleren). Daarna verder zoeken bij SDMS-affiliates of sonografie-opleidingen.
+- Social en Android-heruitnodiging: niet bekeken in deze run.
