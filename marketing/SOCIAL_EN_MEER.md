@@ -2443,3 +2443,11 @@ verdere items opgepakt.
   sonografie-opleidingen.
 - De Android-heruitnodiging is gecontroleerd: in alle drie de bestanden (NL, India, VS) staat geen open item meer, dus die
   is **klaar**.
+
+### Run 13 december 2026 — niets verstuurd (tijdslimiet)
+- De run begon om 10:43, maar de Mac sliep tussendoor; om 20:19 was de limiet van 45 minuten formeel voorbij, dus geen nieuwe
+  Dicom Viewer-mail gestuurd.
+- Gezocht naar SDMS-affiliates: er is geen openbare lijst (de ARDMS-pagina met beroepsverenigingen geeft een 404, SDMS
+  "Who's Who" noemt alleen landelijke verenigingen). Nieuwe leads via een faculteitsprofiel van Kent State: **Ohio Medical
+  Ultrasound Society** (Columbus) en **Northeastern Ohio Ultrasound Society**. Hun sites, adressen en regels zijn nog niet
+  gecontroleerd. Volgende run: één van deze twee nalopen, of sonografie-opleidingen.
