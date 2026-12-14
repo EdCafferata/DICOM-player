@@ -31,8 +31,10 @@ struct DicomViewerApp: App {
     var body: some Scene {
         WindowGroup {
             RootTabView()
-                // "Open in…" vanuit Bestanden, Mail of andere apps.
+                // "Open in…" vanuit Bestanden, Mail of andere apps. dicomviewer:// (deep link van
+                // App Store in-app events) opent alleen de app en importeert niets.
                 .onOpenURL { url in
+                    guard url.isFileURL else { return }
                     FileStore.shared.importFile(from: url)
                 }
         }

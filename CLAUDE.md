@@ -137,6 +137,7 @@ Med.textSecondary = #5A7099
 - [x] Medische dark-mode UI (MedTheme design tokens)
 - [x] Demo DICOM bestanden gebundeld
 - [x] Open-in handler (andere apps kunnen .dcm naar DICOM Player sturen)
+- [x] URL-scheme `dicomviewer://` (opent alleen de app; deep link voor App Store in-app events). Gaat mee in de volgende release; het event (ASC id 6847274459) wacht daarop
 - [x] Series navigator — slices gegroepeerd per serie (#2)
 - [x] Window/Level presets — Abdomen, Long, Bot, Hersenen (#3)
 - [x] Export frame als PNG/JPEG (#5)
