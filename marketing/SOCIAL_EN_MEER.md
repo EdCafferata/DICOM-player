@@ -2451,3 +2451,12 @@ verdere items opgepakt.
   "Who's Who" noemt alleen landelijke verenigingen). Nieuwe leads via een faculteitsprofiel van Kent State: **Ohio Medical
   Ultrasound Society** (Columbus) en **Northeastern Ohio Ultrasound Society**. Hun sites, adressen en regels zijn nog niet
   gecontroleerd. Volgende run: één van deze twee nalopen, of sonografie-opleidingen.
+
+### Run 14 december 2026 — niets verstuurd (tijdslimiet)
+- De leads van 13 december nagezocht: **Ohio Medical Ultrasound Society** en **Northeastern Ohio Ultrasound Society**
+  hebben geen vindbare site of adres. Ze vallen af tot er nieuwe informatie is.
+- **Northern Ohio Vascular Association (NOVA)**, een SVU-chapter: de SVU-pagina is verouderd (symposium uit 2015) en
+  noemt alleen persoonlijke adressen van bestuursleden. Niet gemaild.
+- **Greater Dayton Ultrasound Society**: in de ASE-directory staat alleen een Facebook-groep, geen adres. Geen kanaal.
+- De Mac sliep van 10:43 tot 20:21, dus de tijdslimiet was voorbij. Geen mail gestuurd. Volgende run: sonografie-opleidingen
+  (bv. CAAHEP-geaccrediteerde DMS-programma's) of een NL Golf 4-scancentrum.
