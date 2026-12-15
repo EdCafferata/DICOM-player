@@ -2460,3 +2460,10 @@ verdere items opgepakt.
 - **Greater Dayton Ultrasound Society**: in de ASE-directory staat alleen een Facebook-groep, geen adres. Geen kanaal.
 - De Mac sliep van 10:43 tot 20:21, dus de tijdslimiet was voorbij. Geen mail gestuurd. Volgende run: sonografie-opleidingen
   (bv. CAAHEP-geaccrediteerde DMS-programma's) of een NL Golf 4-scancentrum.
+
+### Run 15 december 2026 — niets verstuurd (tijdslimiet)
+- Gezocht naar sonografie-studentenkanalen: SDMS heeft geen openbare lijst van chapters of studentenverenigingen. De
+  NCUS-nieuwsbrief (najaar 2026) kwam boven, maar NCUS is al gemaild op 2 december, dus niet opnieuw.
+- De Mac sliep van 10:44 tot 19:32, dus de tijdslimiet was voorbij. Geen Dicom Viewer-mail gestuurd. Social: niet bekeken.
+- Volgende run: één CAAHEP-geaccrediteerd DMS-programma (opleidingscoördinator, met eerst een check van de regels) of een
+  andere staatsvereniging voor sonografie die nog niet in dit bestand staat.
