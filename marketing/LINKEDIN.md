@@ -11,6 +11,22 @@
 <!-- Nieuwste bovenaan. Elke entry: datum, welke app, status (klaargezet/
      gepost), de tekst zelf. -->
 
+## 2026-12-16 — Dicom Viewer
+**Status:** klaargezet in composer (nog niet verzonden door Ed) — ingebouwde browser van de Claude-app, ingelogd als in/ed-cafferata. Beurt via rotatie: Dicom Viewer laatst op 25 nov (Duski 9 dec, Riskonacci 2 dec).
+
+"Hoe groot is dat eigenlijk?" Dat is vaak de eerste vraag als iemand zijn eigen scan bekijkt. Tot nu toe kon Dicom Viewer daar niets mee.
+
+Sinds 1 december staat versie 2.2 in de App Store, en daarin kun je afstanden in millimeters meten, direct op het beeld. De app gebruikt daarvoor de pixelafstand die in het DICOM-bestand zelf staat. Verder heeft de app een nieuwe, donkere interface, een knop om het contrast om te keren, een split-view op de iPad en ondersteuning voor 12 talen, waaronder Hindi, Japans en Koreaans.
+
+Wat hetzelfde blijft: de DICOM-parser draait volledig op je toestel. Geen account, geen cloud.
+
+De app is gratis. Wie het werk wil steunen, kan dat via de optionele Tip Jar.
+
+👉 iOS: https://apps.apple.com/nl/app/dicom-viewer-by-the-it-crowd/id1483496527
+👉 Android: https://play.google.com/store/apps/details?id=info.cafferata.dicomviewer
+
+#indiedev #iosdev #buildinpublic #DICOM
+
 ## 2026-11-25 — Dicom Viewer
 **Status:** alleen tekst klaargezet (geen browserverbinding) — Chrome-extensie was verbonden, maar de toestemmingsprompt voor linkedin.com bleef opnieuw 5 minuten onbeantwoord (onbemande run), dus de composer is niet geopend. Beurt via gelijke stand: Dicom Viewer en Riskonacci stonden allebei op 18 nov, en bij gelijke stand gaat Dicom Viewer voor.
 
