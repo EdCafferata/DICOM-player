@@ -2467,3 +2467,16 @@ verdere items opgepakt.
 - De Mac sliep van 10:44 tot 19:32, dus de tijdslimiet was voorbij. Geen Dicom Viewer-mail gestuurd. Social: niet bekeken.
 - Volgende run: één CAAHEP-geaccrediteerd DMS-programma (opleidingscoördinator, met eerst een check van de regels) of een
   andere staatsvereniging voor sonografie die nog niet in dit bestand staat.
+
+### Run 16 december 2026 — USSONAR ✅ gemaild
+- [x] **USSONAR** (Ultrasound School of North American Rheumatologists, uss.memberclicks.net; non-profit met het
+  "Fundamentals in MSK Ultrasound"-programma voor reumatologen en fellows). Algemeen adres **ussonar@srahec.org** (footer van
+  de homepage, beheerd via SRAHEC in Alachua, FL; hetzelfde adres staat in hun sponsorprospectus). Sponsoring is betaald en
+  daar vragen we niet om; geen zelfpromotie- of AI-verbod gevonden. Gemaild op 16 december 2026 via het SMTP-script
+  (onderwerp "A free DICOM viewer for MSK ultrasound learners"). **Eerste contact.** Inhoud: cine player voor echo-loops,
+  series navigator, Window/Level-presets, frame-export, voorbeeldstudies, geen account/reclame en offline, niet diagnostisch,
+  App Store (US, v2.2 gecontroleerd via de iTunes-lookup) + Google Play, vraag om vermelding aan cursisten, in een nieuwsbrief
+  of op een resources-pagina, "not a paid promotion, a sponsorship or an advertising request", met afmeldregel. Geen flyer
+  (vereniging/opleiding). Niet nogmaals mailen zonder reactie.
+- Nieuwe hoek: MSK-/point-of-care-echo-opleidingen voor artsen (naast de sonografieverenigingen). Volgende kandidaten om na
+  te lopen: andere POCUS-/MSK-echocursussen met een algemeen adres. Social: niet bekeken in deze run.
