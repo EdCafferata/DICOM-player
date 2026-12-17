@@ -2480,3 +2480,17 @@ verdere items opgepakt.
   (vereniging/opleiding). Niet nogmaals mailen zonder reactie.
 - Nieuwe hoek: MSK-/point-of-care-echo-opleidingen voor artsen (naast de sonografieverenigingen). Volgende kandidaten om na
   te lopen: andere POCUS-/MSK-echocursussen met een algemeen adres. Social: niet bekeken in deze run.
+
+### Run 17 december 2026 — SPOCUS ✅ gemaild
+- [x] **SPOCUS** (Society of Point of Care Ultrasound, societyofpointofcareultrasound.wildapricot.org / spocus.org;
+  501(c)6 non-profit met het CME-geaccrediteerde "Train-the-Trainer"-programma voor PA-, NP- en CRNA-docenten). Geen algemeen
+  verenigingsadres op de site; de contactpagina linkt alleen naar het associatiebeheer **stephen@planitsat.com** (Plan-it
+  Satisfaction, San Antonio). Geen zelfpromotie- of AI-verbod en geen betaalde listing gevonden (sponsoring bestaat, daar
+  vragen we niet om). Gemaild op 17 december 2026 via het SMTP-script (onderwerp "A free DICOM viewer for POCUS learners
+  (iPhone, iPad, Android)"). **Eerste contact.** Inhoud: cine player voor echo-loops, series navigator, W/L-presets, meten in
+  mm (iPhone/iPad), frame-export, voorbeeldstudies, geen account/reclame en offline, niet diagnostisch, App Store (US, v2.2
+  gecontroleerd via de iTunes-lookup) + Google Play, vraag om vermelding aan docenten/cursisten of op een resources-pagina,
+  geen betaalde promotie/sponsoring, met afmeldregel. Geen flyer (vereniging/opleiding). Niet nogmaals mailen zonder reactie.
+- De Mac sliep tijdens de run (ca. 10:50 → 22:14), dus de tijdslimiet was voorbij. Social: niet bekeken.
+- Volgende kandidaten (POCUS-hoek): SHM (Society of Hospital Medicine) POCUS-programma, AAEM Emergency Ultrasound Section,
+  Penn Medicine POCUS (FOAMed). Eerst regels en een algemeen adres controleren.
