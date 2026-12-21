@@ -2494,3 +2494,17 @@ verdere items opgepakt.
 - De Mac sliep tijdens de run (ca. 10:50 → 22:14), dus de tijdslimiet was voorbij. Social: niet bekeken.
 - Volgende kandidaten (POCUS-hoek): SHM (Society of Hospital Medicine) POCUS-programma, AAEM Emergency Ultrasound Section,
   Penn Medicine POCUS (FOAMed). Eerst regels en een algemeen adres controleren.
+
+### Run 21 december 2026 — AAEM Emergency Ultrasound Section ✅ gemaild
+- [x] **EUS-AAEM** (Emergency Ultrasound Section van de American Academy of Emergency Medicine; leden-nieuwsbrief "The POCUS
+  Report", "Emergency POCUS Training"-cursussen en een resources-pagina). De sectiepagina (aaem.org/get-involved/sections/eus/)
+  noemt geen eigen adres; staff liaison is volgens de zoekresultaten Roxanne Dobbs. Daarom gemaild naar het algemene adres
+  **info@aaem.org** (footer van aaem.org), met het verzoek door te sturen naar de staff liaison/het bestuur van de sectie.
+  Geen zelfpromotie- of AI-verbod gevonden; de nieuwsbrief is voor bijdragen van leden, daar vragen we niet om. Gemaild op
+  21 december 2026 via het SMTP-script (onderwerp "For the Emergency Ultrasound Section: a free DICOM viewer for POCUS
+  learners"). **Eerste contact.** Inhoud: cine player voor echo-loops, series navigator, W/L-presets, meten in mm
+  (iPhone/iPad), frame-export, voorbeeldstudies, geen account/reclame en offline, niet diagnostisch, App Store (US, v2.2
+  gecontroleerd via de iTunes-lookup) + Google Play, vraag om vermelding op de resources-pagina, in The POCUS Report of bij
+  een cursus, geen betaalde promotie/sponsoring, met afmeldregel. Geen flyer (vereniging). Niet nogmaals mailen zonder reactie.
+- Volgende kandidaten (POCUS-hoek): SHM (Society of Hospital Medicine) POCUS-programma, Penn Medicine POCUS (FOAMed). Eerst
+  regels en een algemeen adres controleren. Social en NL/India: niet bekeken in deze run.
