@@ -2518,6 +2518,9 @@ verdere items opgepakt.
   series navigator, W/L-presets, meten in mm (iPhone/iPad, v2.2 gecontroleerd via de iTunes-lookup), frame-export,
   voorbeeldstudies, geen account/reclame, offline, niet diagnostisch, App Store (US) + Google Play, vraag om delen met
   SIG-leden (resources/nieuwsbrief), geen betaalde promotie, met afmeldregel. Geen flyer (vereniging). Niet nogmaals mailen.
-- SHM (Society of Hospital Medicine) POCUS SIG: geen eigen adres gevonden, alleen customerservice@ en het committee-adres
-  abstracts@hospitalmedicine.org → nog niet gemaild; kandidaat voor een volgende run (customerservice@ met doorstuurverzoek).
+- [x] **SHM POCUS SIG** (Society of Hospital Medicine): geen eigen adres gevonden. Daarom op 22 december 2026 (middag, op
+  verzoek van Ed "proceed") gemaild naar het algemene adres **customerservice@hospitalmedicine.org** (footer van de site), met het
+  verzoek de mail door te sturen naar de staff liaison of de leiding van de SIG. Onderwerp "Please forward to the POCUS SIG: a free
+  DICOM viewer for reviewing ultrasound loops". Inhoud gelijk aan de ASE-mail, maar gericht op hospitalists. **Eerste contact.**
+  Geen flyer (vereniging). Niet nogmaals mailen zonder reactie.
 - Social en NL/India: niet bekeken in deze run (NL- en India-checklists hebben alleen nog on-hold-items).
