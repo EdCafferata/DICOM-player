@@ -2508,3 +2508,16 @@ verdere items opgepakt.
   een cursus, geen betaalde promotie/sponsoring, met afmeldregel. Geen flyer (vereniging). Niet nogmaals mailen zonder reactie.
 - Volgende kandidaten (POCUS-hoek): SHM (Society of Hospital Medicine) POCUS-programma, Penn Medicine POCUS (FOAMed). Eerst
   regels en een algemeen adres controleren. Social en NL/India: niet bekeken in deze run.
+
+### Run 22 december 2026 — ASE POCUS Specialty Interest Group ✅ gemaild
+- [x] **ASE POCUS SIG** (Point of Care Ultrasound Specialty Interest Group van de American Society of Echocardiography; cardiaal
+  en niet-cardiaal POCUS, leden uit eerste lijn, SEH, IC en kindergeneeskunde). Volgens de SIG-pagina
+  (asecho.org/membership/get-involved/special-interest-groups/point-of-care-ultrasound-pocus-sig/) gaan vragen naar
+  **SIGS@ASEcho.org**. Geen zelfpromotie- of AI-verbod gevonden. Gemaild op 22 december 2026 via het SMTP-script (onderwerp
+  "For the POCUS SIG: a free DICOM viewer for reviewing echo loops"). **Eerste contact.** Inhoud: cine player voor echo-loops,
+  series navigator, W/L-presets, meten in mm (iPhone/iPad, v2.2 gecontroleerd via de iTunes-lookup), frame-export,
+  voorbeeldstudies, geen account/reclame, offline, niet diagnostisch, App Store (US) + Google Play, vraag om delen met
+  SIG-leden (resources/nieuwsbrief), geen betaalde promotie, met afmeldregel. Geen flyer (vereniging). Niet nogmaals mailen.
+- SHM (Society of Hospital Medicine) POCUS SIG: geen eigen adres gevonden, alleen customerservice@ en het committee-adres
+  abstracts@hospitalmedicine.org → nog niet gemaild; kandidaat voor een volgende run (customerservice@ met doorstuurverzoek).
+- Social en NL/India: niet bekeken in deze run (NL- en India-checklists hebben alleen nog on-hold-items).
