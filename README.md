@@ -1,6 +1,6 @@
 # Dicom Viewer by The IT Crowd
 
-🔒 Laatste security check: 2026-12-23 11:23 CET
+🔒 Laatste security check: 2026-12-23 21:03 CET
 
 [![App Store](https://img.shields.io/badge/App_Store-v2.2-blue?logo=apple)](https://apps.apple.com/nl/app/dicom-viewer-by-the-it-crowd/id1483496527)
 [![Platform](https://img.shields.io/badge/iOS-16.0%2B-lightgrey?logo=apple)](https://apps.apple.com/nl/app/dicom-viewer-by-the-it-crowd/id1483496527)
