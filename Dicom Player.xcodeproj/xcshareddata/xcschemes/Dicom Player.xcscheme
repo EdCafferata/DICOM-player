@@ -39,6 +39,16 @@
                ReferencedContainer = "container:Dicom Player.xcodeproj">
             </BuildableReference>
          </TestableReference>
+         <TestableReference
+            skipped = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "957AC51DD23340A2B941CEF5"
+               BuildableName = "DicomPlayerUITests.xctest"
+               BlueprintName = "DicomPlayerUITests"
+               ReferencedContainer = "container:Dicom Player.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
       </Testables>
    </TestAction>
    <LaunchAction

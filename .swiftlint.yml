@@ -4,6 +4,7 @@ included:
   - Models
   - Views
   - DicomPlayerTests
+  - DicomPlayerUITests
 disabled_rules:
   - identifier_name
   - type_name

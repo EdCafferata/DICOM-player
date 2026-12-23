@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		0300D0F8BF6A0DC34CE5EA07 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0CA497CC1A63712B0D3C7AC0 /* Foundation.framework */; };
+		27DE4595E2557344D51DFEFD /* SmokeUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADD1A70BD6106D6AC75D89DA /* SmokeUITests.swift */; };
 		5B7CA84471BFA7A707940CFD /* DICOMParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F2161EB2EF0DC61D08CDB44 /* DICOMParserTests.swift */; };
 		6E2D2C8825C6B18300AF0F11 /* DicomFileManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E2D2C8725C6B18300AF0F11 /* DicomFileManager.swift */; };
 		6E2D2C8B25C6B59400AF0F11 /* DicomFileInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E2D2C8A25C6B59400AF0F11 /* DicomFileInfo.swift */; };
@@ -24,6 +25,7 @@
 		AABB000130TIP0001TIP0001 /* TipJarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AABB000130TIP0000TIP0000 /* TipJarView.swift */; };
 		AABB000140APS0001APS0001 /* AppScreens.swift in Sources */ = {isa = PBXBuildFile; fileRef = AABB000140APS0000APS0000 /* AppScreens.swift */; };
 		AABB000150LOC0001LOC0001 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = AABB000150LOC0000LOC0000 /* Localizable.xcstrings */; };
+		D7526285C56D655AC8259946 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0CA497CC1A63712B0D3C7AC0 /* Foundation.framework */; };
 		DD93EAA72FBA5E05001C2B46 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = DD93EAA62FBA5E05001C2B46 /* PrivacyInfo.xcprivacy */; };
 		DDED0CDC2FCCC34F008F9E92 /* StoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DDED0CDB2FCCC34F008F9E92 /* StoreKit.framework */; };
 		DE738E501FAC76BA00BAB85D /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE738E4F1FAC76BA00BAB85D /* AppDelegate.swift */; };
@@ -35,6 +37,13 @@
 
 /* Begin PBXContainerItemProxy section */
 		7E6DD95CE969373BF0EB89B5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DE738E441FAC76BA00BAB85D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DE738E4B1FAC76BA00BAB85D;
+			remoteInfo = "Dicom Player";
+		};
+		829072CAE948E0E300830760 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = DE738E441FAC76BA00BAB85D /* Project object */;
 			proxyType = 1;
@@ -65,6 +74,7 @@
 		AABB000130TIP0000TIP0000 /* TipJarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipJarView.swift; sourceTree = "<group>"; };
 		AABB000140APS0000APS0000 /* AppScreens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppScreens.swift; sourceTree = "<group>"; };
 		AABB000150LOC0000LOC0000 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		ADD1A70BD6106D6AC75D89DA /* SmokeUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SmokeUITests.swift; sourceTree = "<group>"; };
 		DD93EAA62FBA5E05001C2B46 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		DDED0CDB2FCCC34F008F9E92 /* StoreKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = StoreKit.framework; path = System/Library/Frameworks/StoreKit.framework; sourceTree = SDKROOT; };
 		DE738E4C1FAC76BA00BAB85D /* Dicom Player.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Dicom Player.app"; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -74,6 +84,7 @@
 		DE738E561FAC76BA00BAB85D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		DE738E591FAC76BA00BAB85D /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		DE738E5B1FAC76BA00BAB85D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F4FB93290795C2BB8575D6BA /* DicomPlayerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DicomPlayerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -82,6 +93,14 @@
 			buildActionMask = 2147483647;
 			files = (
 				0300D0F8BF6A0DC34CE5EA07 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AAF6AE2C70C02349FF517977 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D7526285C56D655AC8259946 /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -96,6 +115,15 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		1D8DFC7EFB04B418A2F72B8E /* DicomPlayerUITests */ = {
+			isa = PBXGroup;
+			children = (
+				ADD1A70BD6106D6AC75D89DA /* SmokeUITests.swift */,
+			);
+			name = DicomPlayerUITests;
+			path = DicomPlayerUITests;
+			sourceTree = "<group>";
+		};
 		69D8A877BBDF931AC09CE16A /* iOS */ = {
 			isa = PBXGroup;
 			children = (
@@ -191,6 +219,7 @@
 				DDED0CDA2FCCC34F008F9E92 /* Frameworks */,
 				DE738E4D1FAC76BA00BAB85D /* Products */,
 				C311477426BCC77822A46081 /* DicomPlayerTests */,
+				1D8DFC7EFB04B418A2F72B8E /* DicomPlayerUITests */,
 			);
 			sourceTree = "<group>";
 		};
@@ -199,6 +228,7 @@
 			children = (
 				DE738E4C1FAC76BA00BAB85D /* Dicom Player.app */,
 				69FF7765D5E872EA503DB032 /* DicomPlayerTests.xctest */,
+				F4FB93290795C2BB8575D6BA /* DicomPlayerUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -223,6 +253,24 @@
 			productName = DicomPlayerTests;
 			productReference = 69FF7765D5E872EA503DB032 /* DicomPlayerTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		957AC51DD23340A2B941CEF5 /* DicomPlayerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ED5744AA1F956A99DE8A74B0 /* Build configuration list for PBXNativeTarget "DicomPlayerUITests" */;
+			buildPhases = (
+				794017FC3601834B72207B92 /* Sources */,
+				AAF6AE2C70C02349FF517977 /* Frameworks */,
+				6230602E3DFABE20C5D257E8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3B66BC9FE76AE303D547ECEF /* PBXTargetDependency */,
+			);
+			name = DicomPlayerUITests;
+			productName = DicomPlayerUITests;
+			productReference = F4FB93290795C2BB8575D6BA /* DicomPlayerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 		DE738E4B1FAC76BA00BAB85D /* Dicom Player */ = {
 			isa = PBXNativeTarget;
@@ -284,11 +332,19 @@
 			targets = (
 				DE738E4B1FAC76BA00BAB85D /* Dicom Player */,
 				59D0F79A2F9F60B5EE89F376 /* DicomPlayerTests */,
+				957AC51DD23340A2B941CEF5 /* DicomPlayerUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		6230602E3DFABE20C5D257E8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		797809C54D87751C7C5F196D /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -322,6 +378,14 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		794017FC3601834B72207B92 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				27DE4595E2557344D51DFEFD /* SmokeUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		DE738E481FAC76BA00BAB85D /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -345,6 +409,12 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		3B66BC9FE76AE303D547ECEF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Dicom Player";
+			target = DE738E4B1FAC76BA00BAB85D /* Dicom Player */;
+			targetProxy = 829072CAE948E0E300830760 /* PBXContainerItemProxy */;
+		};
 		B34D8C0B20AA66C0E8D2221C /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = "Dicom Player";
@@ -408,6 +478,41 @@
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Dicom Player.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Dicom Player";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AE13937D8DBC9ACF2FD00A48 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 9J2S23WJH3;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				PRODUCT_BUNDLE_IDENTIFIER = info.cafferata.dicomplayer.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Dicom Player";
+			};
+			name = Debug;
+		};
+		D23F64E24AAD10A7FCAC4BA0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 9J2S23WJH3;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				PRODUCT_BUNDLE_IDENTIFIER = info.cafferata.dicomplayer.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Dicom Player";
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
@@ -615,6 +720,15 @@
 			buildConfigurations = (
 				DE738E5F1FAC76BA00BAB85D /* Debug */,
 				DE738E601FAC76BA00BAB85D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ED5744AA1F956A99DE8A74B0 /* Build configuration list for PBXNativeTarget "DicomPlayerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D23F64E24AAD10A7FCAC4BA0 /* Release */,
+				AE13937D8DBC9ACF2FD00A48 /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
