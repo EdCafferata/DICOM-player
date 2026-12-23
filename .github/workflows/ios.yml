@@ -19,13 +19,21 @@ concurrency:
 jobs:
   lint:
     name: SwiftLint
-    runs-on: macos-latest
+    # Linux: lint heeft geen Mac nodig, en macOS-runners zijn vaak niet beschikbaar.
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - name: Install SwiftLint
-        run: brew install swiftlint
+        env:
+          VERSION: "0.65.1"
+          SHA256: "caeed6f4a679c35539ffaf124f6c4ab4a8416917f7d8796279dc52b74026059d"
+        run: |
+          curl -fsSL --max-time 120 -o "$RUNNER_TEMP/swiftlint.zip" \
+            "https://github.com/realm/SwiftLint/releases/download/${VERSION}/swiftlint_linux_amd64.zip"
+          echo "${SHA256}  $RUNNER_TEMP/swiftlint.zip" | sha256sum -c -
+          unzip -q "$RUNNER_TEMP/swiftlint.zip" -d "$RUNNER_TEMP/swiftlint"
       - name: Lint
-        run: swiftlint lint --reporter github-actions-logging
+        run: '"$RUNNER_TEMP/swiftlint/swiftlint-static" lint --reporter github-actions-logging'
 
   build-test:
     name: Build & Test
