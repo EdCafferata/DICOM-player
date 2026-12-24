@@ -2524,3 +2524,11 @@ verdere items opgepakt.
   DICOM viewer for reviewing ultrasound loops". Inhoud gelijk aan de ASE-mail, maar gericht op hospitalists. **Eerste contact.**
   Geen flyer (vereniging). Niet nogmaals mailen zonder reactie.
 - Social en NL/India: niet bekeken in deze run (NL- en India-checklists hebben alleen nog on-hold-items).
+
+### Run 24 december 2026 — VS: niets gemaild, wel nagelopen
+- Deze run ging naar NL: SonoSkills gemaild, zie `NEDERLANDSE_BRONNEN.md`.
+- **POCUS 101** (pocus101.com): heeft een redactieadres, maar de gebruiksvoorwaarden verbieden gebruik van de site voor
+  reclame of marketing → uit voorzichtigheid niet gemaild.
+- **NephroPOCUS**: alleen een contactformulier. **Core Ultrasound**: contactpagina bevat opvultekst, geen adres.
+  **University of Toronto PIE/POCUS**: alleen een feedbackformulier.
+- **Penn POCUS** (med.upenn.edu/POCUS): op de site staat alleen een persoonlijk medewerkersadres → niet gemaild.

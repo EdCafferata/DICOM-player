@@ -849,3 +849,13 @@ Met vriendelijke groet,
 Ed Cafferata — The IT Crowd
 edcafferata@icloud.com
 ```
+
+### Run 24 december 2026 — SonoSkills ✅ gemaild
+- [x] **SonoSkills** (Roermond; opleider in echografie voor zorgverleners, ook de organisatie achter ultrasoundcases.info) —
+  **info@sonoskills.com** (contactpagina). Geen zelfpromotie- of AI-verbod gezien op de contactpagina; de algemene
+  voorwaarden zijn niet gelezen. Gemaild op 24 december 2026 via het SMTP-script, in het Nederlands (onderwerp "Gratis
+  DICOM-viewer voor cursisten echografie (iPhone, iPad, Android)"). **Eerste contact.** Inhoud: cine player voor echo-loops,
+  Window/Level-presets, frame-export, meten in mm (iPhone/iPad), voorbeeldstudies, offline, geen account/reclame, niet
+  diagnostisch, App Store (NL, v2.2 gecontroleerd via de iTunes-lookup) + Google Play, vraag om vermelding bij cursisten,
+  geen betaalde promotie, met afmeldregel. Geen flyer (opleider, geen scancentrum). Niet nogmaals mailen zonder reactie.
+- Nieuwe hoek: Nederlandse echo-opleiders. Volgende kandidaten: andere opleiders met een algemeen adres.
