@@ -2532,3 +2532,16 @@ verdere items opgepakt.
 - **NephroPOCUS**: alleen een contactformulier. **Core Ultrasound**: contactpagina bevat opvultekst, geen adres.
   **University of Toronto PIE/POCUS**: alleen een feedbackformulier.
 - **Penn POCUS** (med.upenn.edu/POCUS): op de site staat alleen een persoonlijk medewerkersadres → niet gemaild.
+
+### Run 25 december 2026 — SUSME ✅ gemaild
+- [x] **SUSME** (Society of Ultrasound in Medical Education, susme.org; 501(c)(3), docenten die echografie in de medische opleiding
+  geven, plus studenten) — **info@susme.org** (contactpagina, onderwerp "Education", ook voor teaching resources). Hun
+  Education- en Resources-pagina's melden dat er een nieuwe plek voor lesmateriaal in de maak is; daar haakt de mail op in. Geen
+  zelfpromotie- of AI-verbod gezien op de contact-, Education- en Resources-pagina. Gemaild op 25 december 2026 via het
+  SMTP-script (onderwerp "Education: a free DICOM viewer for ultrasound teaching (iPhone, iPad, Android)"). **Eerste contact.**
+  Inhoud: cine player voor echo-loops, series navigator, W/L-presets, meten in mm (iPhone/iPad), frame-export,
+  voorbeeldstudies, offline, geen account/reclame, niet diagnostisch, App Store (US, v2.2 gecontroleerd via de iTunes-lookup) +
+  Google Play, geen sponsoring of advertentie, met afmeldregel. Geen flyer (vereniging). Niet nogmaals mailen zonder reactie.
+- **WINFOCUS** (winfocus.org): de contactpagina toont vooral persoonlijke adressen van landencontacten → niet gemaild.
+  **The POCUS Atlas**: geen e-mailadres gevonden op de contactpagina.
+- NL en India: geen nieuwe actie; de open items staan on hold. Social: niets gepost.
