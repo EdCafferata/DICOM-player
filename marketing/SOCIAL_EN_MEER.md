@@ -2545,3 +2545,17 @@ verdere items opgepakt.
 - **WINFOCUS** (winfocus.org): de contactpagina toont vooral persoonlijke adressen van landencontacten → niet gemaild.
   **The POCUS Atlas**: geen e-mailadres gevonden op de contactpagina.
 - NL en India: geen nieuwe actie; de open items staan on hold. Social: niets gepost.
+
+### Run 26 december 2026 — DVTA (Duitsland) ✅ gemaild
+- [x] **DVTA** (Dachverband für Technologen/-innen und Analytiker/-innen in der Medizin Deutschland, dvta.de; o.a. radiologisch
+  laboranten, MTR) — **info@dvta-ev.de** (impressum). De pagina dvta.de/lernplattformen somt leerplatforms voor radiologie op; de
+  mail vraagt om opname daar of om doorsturen naar de Fachvertretung Radiologie. Geen zelfpromotie- of AI-verbod gezien op de
+  gelezen pagina's. Gemaild op 26 december 2026 via het SMTP-script, in het Duits (onderwerp "Kostenloser DICOM-Viewer für
+  MTR-Auszubildende (Vorschlag für Ihre Seite Lernplattformen)"). **Eerste contact.** App Store (DE, v2.2 gecontroleerd via de
+  iTunes-lookup) + Google Play, niet diagnostisch, geen reclame of sponsoring, met afmeldregel. Geen flyer (vereniging). Kantoor
+  dicht t/m 3 januari 2027. Niet nogmaals mailen zonder reactie.
+- **Nieuwe hoek: Duitstalige vakverenigingen** (app en beide winkelpagina's zijn in het Duits). Kandidaten, regels nog nalopen:
+  **DEGUM** (geschaeftsstelle@degum.de), **ÖGUM** (geschaeftsstelle@oegum.at, heeft ook studententutoren), **DGMTR** en **VMTRO**
+  (adressen nog zoeken). Vakblad **MT im Dialog** (orgaan van de DVTA) gaat naar Springer Medizin; eerste nummer 17 februari 2027.
+- NL en India: geen nieuwe actie; de open items staan op hold. Eén zoekopdracht voor India leverde alleen kanalen op die al in
+  `INDIA_BRONNEN.md` staan. Social: niets gepost.
