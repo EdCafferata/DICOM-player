@@ -2559,3 +2559,13 @@ verdere items opgepakt.
   (adressen nog zoeken). Vakblad **MT im Dialog** (orgaan van de DVTA) gaat naar Springer Medizin; eerste nummer 17 februari 2027.
 - NL en India: geen nieuwe actie; de open items staan op hold. Eén zoekopdracht voor India leverde alleen kanalen op die al in
   `INDIA_BRONNEN.md` staan. Social: niets gepost.
+
+### Run 26 december 2026 (middag, op verzoek van Ed "proceed") — DGMTR (DE) en ÖGUM (AT) ✅ gemaild
+Beide via het SMTP-script, 1-op-1, Duits, App Store (DE/AT, v2.2 gecontroleerd via de iTunes-lookup) + Google Play, niet
+diagnostisch, geen reclame of sponsoring, met afmeldregel, geen flyer (vereniging). **Eerste contact**; niet nogmaals mailen.
+- [x] **DGMTR** (Deutsche Gesellschaft für Medizinische Technolog:innen für Radiologie, onderdeel van de Deutsche
+  Röntgengesellschaft) — **dgmtr@drg.de** (contactpagina). Invalshoek: **LehrRAD**, hun platform voor MTR-docenten.
+- [x] **ÖGUM** (Österreichische Gesellschaft für Ultraschall in der Medizin) — **geschaeftsstelle@oegum.at** (impressum).
+  Invalshoek: studententutoren en cursisten; ze hebben ook een nieuwsbrief.
+- [ ] **DEGUM** (geschaeftsstelle@degum.de) — bewust uitgesteld: kantoor dicht t/m 4 januari 2027, mailen vanaf 5 januari.
+- [ ] **VMTRO** (info@vmtro.de) — regels en doelgroep nog nalopen.
