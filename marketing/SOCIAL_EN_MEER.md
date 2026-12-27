@@ -2568,4 +2568,14 @@ diagnostisch, geen reclame of sponsoring, met afmeldregel, geen flyer (verenigin
 - [x] **ÖGUM** (Österreichische Gesellschaft für Ultraschall in der Medizin) — **geschaeftsstelle@oegum.at** (impressum).
   Invalshoek: studententutoren en cursisten; ze hebben ook een nieuwsbrief.
 - [ ] **DEGUM** (geschaeftsstelle@degum.de) — bewust uitgesteld: kantoor dicht t/m 4 januari 2027, mailen vanaf 5 januari.
-- [ ] **VMTRO** (info@vmtro.de) — regels en doelgroep nog nalopen.
+- [x] **VMTRO** (info@vmtro.de) — ✅ gemaild 27 december 2026, zie de run hieronder.
+
+### Run 27 december 2026 — VMTRO (Duitsland) ✅ gemaild
+- [x] **VMTRO** (Verband Medizinischer Technologen für Radiologie in der Radioonkologie, vmtro.de; MTR in de radiotherapie) —
+  **info@vmtro.de** (impressum). Invalshoek: hun pagina "Nützliche Links", met de vraag om vermelding daar of een tip aan leerlingen
+  en leden. Geen zelfpromotie- of AI-verbod gezien op de gelezen pagina's. Gemaild via het SMTP-script, in het Duits (onderwerp
+  "Kostenloser DICOM-Viewer zum Lernen (Vorschlag für Ihre Seite „Nützliche Links“)"). **Eerste contact.** App Store (DE, v2.2
+  gecontroleerd via de iTunes-lookup) + Google Play, niet diagnostisch en geen bestralingsplanning, geen reclame of sponsoring, met
+  afmeldregel. Geen flyer (vereniging). Niet nogmaals mailen zonder reactie.
+- Volgende: **DEGUM** vanaf 5 januari 2027. Eén zoekopdracht naar VS-verenigingen gaf geen nieuw kanaal met een algemeen adres.
+- NL en India: geen nieuwe actie; de open items staan on hold. Social: niets gepost.
