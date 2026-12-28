@@ -2579,3 +2579,15 @@ diagnostisch, geen reclame of sponsoring, met afmeldregel, geen flyer (verenigin
   afmeldregel. Geen flyer (vereniging). Niet nogmaals mailen zonder reactie.
 - Volgende: **DEGUM** vanaf 5 januari 2027. Eén zoekopdracht naar VS-verenigingen gaf geen nieuw kanaal met een algemeen adres.
 - NL en India: geen nieuwe actie; de open items staan on hold. Social: niets gepost.
+
+### Run 28 december 2026 — rtaustria (AT) en SVMTR (CH) ✅ gemaild
+Beide via het SMTP-script, 1-op-1, Duits, App Store (AT/CH, v2.2 gecontroleerd via de iTunes-lookup) + Google Play, niet
+diagnostisch, geen reclame of sponsoring, met afmeldregel, geen flyer (vereniging). **Eerste contact**; niet nogmaals mailen zonder
+reactie.
+- [x] **rtaustria** (Berufsfachverband für Radiologietechnologie Österreich) — **office@radiologietechnologen.at** (impressum).
+  Invalshoek: hun "Student Point" en nieuwsbrief. Geen zelfpromotie- of AI-verbod gezien op impressum, pers- en AGB-pagina.
+- [x] **SVMTR/ASTRM** (Zwitserse vereniging van radiologisch laboranten, Sursee) — **info@svmtr.ch** (contactpagina). Invalshoek:
+  leerlingen en opleiders (HF/Bachelor). Geen verbod gezien op contact-, impressum- en mediapagina. jobs@svmtr.ch is voor betaalde
+  advertenties en niet gebruikt.
+- **Kandidaat:** **SGUM/SSUM** (Zwitserse echografievereniging) — sgum@sgum.ch (contactpagina); regels nog nalopen.
+- Volgende: **DEGUM** vanaf 5 januari 2027. NL en India: geen nieuwe actie; de open items staan on hold. Social: niets gepost.
