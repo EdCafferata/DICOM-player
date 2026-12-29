@@ -2589,5 +2589,16 @@ reactie.
 - [x] **SVMTR/ASTRM** (Zwitserse vereniging van radiologisch laboranten, Sursee) — **info@svmtr.ch** (contactpagina). Invalshoek:
   leerlingen en opleiders (HF/Bachelor). Geen verbod gezien op contact-, impressum- en mediapagina. jobs@svmtr.ch is voor betaalde
   advertenties en niet gebruikt.
-- **Kandidaat:** **SGUM/SSUM** (Zwitserse echografievereniging) — sgum@sgum.ch (contactpagina); regels nog nalopen.
+- **Kandidaat:** **SGUM/SSUM** (Zwitserse echografievereniging) — sgum@sgum.ch (contactpagina) ✅ gemaild 29 dec, zie de run hieronder.
+- Volgende: **DEGUM** vanaf 5 januari 2027. NL en India: geen nieuwe actie; de open items staan on hold. Social: niets gepost.
+
+### Run 29 december 2026 — SGUM/SSUM (Zwitserland) ✅ gemaild
+- [x] **SGUM/SSUM** (Schweizerische Gesellschaft für Ultraschall in der Medizin, Sursee) — **sgum@sgum.ch** (contactpagina,
+  site sgum-ssum.ch). Invalshoek: "E-Learning" onder "Wissen & FAQ", cursisten en de Young Sonographers. Geen zelfpromotie- of
+  AI-verbod gezien op contactpagina en impressum. Via het SMTP-script, in het Duits, App Store (CH, v2.2 gecontroleerd via de
+  iTunes-lookup) + Google Play, niet diagnostisch, geen reclame of sponsoring, met afmeldregel, geen flyer (vereniging). **Eerste
+  contact**; niet nogmaals mailen zonder reactie.
+- **Kandidaten:** **Forum Junge Radiologie** (DE, junge-radiologie@drg.de): valt onder de Deutsche Röntgengesellschaft, net als
+  DGMTR (gemaild 26 dec), dus eerst een reactie daar afwachten. **SGR-SSR** (CH, info@sgr-ssr.ch), **DGNR / Junge Neuroradiologie**
+  (dgnr@neuroradiologie.de; heeft een "Linksammlung") en **bvmd** (Duitse geneeskundestudenten, bvmd.de/kontaktmails): regels nog nalopen.
 - Volgende: **DEGUM** vanaf 5 januari 2027. NL en India: geen nieuwe actie; de open items staan on hold. Social: niets gepost.
