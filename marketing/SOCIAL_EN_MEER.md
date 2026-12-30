@@ -2613,3 +2613,9 @@ geen reclame of sponsoring, met afmeldregel, geen flyer (vereniging). **Eerste c
   verantwoordelijken voor medische opleiding. Geen verbod gezien op kontaktmails, impressum en partnerpagina.
 - **Kandidaat:** **SGR-SSR** (CH, info@sgr-ssr.ch): regels nog nalopen.
 - Volgende: **DEGUM** vanaf 5 januari 2027. NL en India: geen nieuwe actie; de open items staan on hold. Social: niets gepost.
+
+### Run 30 december 2026 (middag, op verzoek van Ed "proceed") — SAYR (Zwitserland) ✅ gemaild
+- [x] **SAYR** (Swiss Association of Young Radiologists, onderdeel van SGR-SSR; ook voor geneeskundestudenten) — **sayr@sgr-ssr.ch**
+  (sgr-ssr.ch/sayr). Geen verbod gezien op de SAYR- en contactpagina. Via het SMTP-script, in het Duits, App Store (CH, v2.2
+  gecontroleerd via de iTunes-lookup) + Google Play, niet diagnostisch, geen reclame of sponsoring, met afmeldregel, geen flyer
+  (vereniging). **Eerste contact**; niet nogmaals mailen zonder reactie. SGR-SSR zelf (info@) dus niet ook nog mailen.
