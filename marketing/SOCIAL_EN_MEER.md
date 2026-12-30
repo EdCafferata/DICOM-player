@@ -2602,3 +2602,14 @@ reactie.
   DGMTR (gemaild 26 dec), dus eerst een reactie daar afwachten. **SGR-SSR** (CH, info@sgr-ssr.ch), **DGNR / Junge Neuroradiologie**
   (dgnr@neuroradiologie.de; heeft een "Linksammlung") en **bvmd** (Duitse geneeskundestudenten, bvmd.de/kontaktmails): regels nog nalopen.
 - Volgende: **DEGUM** vanaf 5 januari 2027. NL en India: geen nieuwe actie; de open items staan on hold. Social: niets gepost.
+
+### Run 30 december 2026 — Junge Neuroradiologie en bvmd (Duitsland) ✅ gemaild
+Beide via het SMTP-script, 1-op-1, Duits, App Store (DE, v2.2 gecontroleerd via de iTunes-lookup) + Google Play, niet diagnostisch,
+geen reclame of sponsoring, met afmeldregel, geen flyer (vereniging). **Eerste contact**; niet nogmaals mailen zonder reactie.
+- [x] **Junge Neuroradiologie** (onderdeel van de DGNR) — **junge-neuroradiologie@dgnr.org** (eigen pagina op dgnr.org). Invalshoek:
+  vermelding op hun linkpagina "Auch für euch interessant!". Geen verbod gezien op die pagina's en in het impressum. De DGNR zelf
+  (dgnr@neuroradiologie.de) dus niet ook nog mailen.
+- [x] **bvmd** (Duitse geneeskundestudenten) — **info@bvmd.de** (Geschäftsstelle), met het verzoek door te sturen naar de
+  verantwoordelijken voor medische opleiding. Geen verbod gezien op kontaktmails, impressum en partnerpagina.
+- **Kandidaat:** **SGR-SSR** (CH, info@sgr-ssr.ch): regels nog nalopen.
+- Volgende: **DEGUM** vanaf 5 januari 2027. NL en India: geen nieuwe actie; de open items staan on hold. Social: niets gepost.
