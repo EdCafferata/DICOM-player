@@ -2619,3 +2619,15 @@ geen reclame of sponsoring, met afmeldregel, geen flyer (vereniging). **Eerste c
   (sgr-ssr.ch/sayr). Geen verbod gezien op de SAYR- en contactpagina. Via het SMTP-script, in het Duits, App Store (CH, v2.2
   gecontroleerd via de iTunes-lookup) + Google Play, niet diagnostisch, geen reclame of sponsoring, met afmeldregel, geen flyer
   (vereniging). **Eerste contact**; niet nogmaals mailen zonder reactie. SGR-SSR zelf (info@) dus niet ook nog mailen.
+
+### Run 31 december 2026 — Sono4you (AT/internationaal) en swimsa (Zwitserland) ✅ gemaild
+Beide via het SMTP-script, 1-op-1, App Store (AT/CH, v2.2 gecontroleerd via de iTunes-lookup) + Google Play, niet diagnostisch, geen
+reclame of sponsoring, met afmeldregel, geen flyer (vereniging). **Eerste contact**; niet nogmaals mailen zonder reactie.
+- [x] **Sono4you** (studentenvereniging die gratis echocursussen geeft, Wenen plus locaties in o.a. Duitsland, Italië en Tsjechië) —
+  **office@sono4you.org** (homepage: algemene vragen over het hele initiatief). In het Duits. Geen verbod gezien op de homepage. De
+  losse locaties dus niet ook nog mailen.
+- [x] **swimsa** (Zwitserse geneeskundestudenten, noemt zelf ruim 10.000 studenten) — **contact@swimsa.ch** (homepage). In het Engels,
+  met het verzoek door te sturen naar wie over medisch onderwijs gaat. Geen verbod gezien op de homepage; sponsoring bestaat, daar
+  vragen we niet om.
+- **Kandidaat:** **ÖRG** (Oostenrijkse röntgenvereniging, office@oerg.at): regels nog nalopen.
+- Volgende: **DEGUM** vanaf 5 januari 2027. NL en India: geen nieuwe actie; de open items staan on hold. Social: niets gepost.
