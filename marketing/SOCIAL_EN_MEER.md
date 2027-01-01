@@ -2631,3 +2631,17 @@ reclame of sponsoring, met afmeldregel, geen flyer (vereniging). **Eerste contac
   vragen we niet om.
 - **Kandidaat:** **ÖRG** (Oostenrijkse röntgenvereniging, office@oerg.at): regels nog nalopen.
 - Volgende: **DEGUM** vanaf 5 januari 2027. NL en India: geen nieuwe actie; de open items staan on hold. Social: niets gepost.
+
+### Run 1 januari 2027 — SERAM (Spanje) en AFPPE (Frankrijk) ✅ gemaild
+**Nieuwe hoek: Spaanse en Franse vakverenigingen** (app en beide winkelpagina's zijn in die talen). Beide via het SMTP-script, 1-op-1,
+App Store (ES/FR, v2.2 gecontroleerd via de iTunes-lookup) + Google Play, niet diagnostisch, geen reclame of sponsoring, met afmeldregel,
+geen flyer (vereniging). **Eerste contact**; niet nogmaals mailen zonder reactie.
+- [x] **SERAM** (Spaanse radiologievereniging, Madrid) — **secretaria@seram.es** (contactpagina). In het Spaans. Invalshoek: hun pagina
+  "Webs de Interés" en de residenten. Geen verbod gezien op contact- en residentenpagina; in het aviso legal het eerste deel gelezen. De
+  residentengroep (residentes@seram.es) dus niet ook nog mailen.
+- [x] **AFPPE** (Franse vereniging van radiologisch laboranten) — **siege.asso@afppe.com** (homepage). In het Frans. Invalshoek: studenten
+  en hun pagina "Liens". Alleen de homepage gelezen, geen verbod gezien; de contactpagina gaf een 404.
+- **Kandidaten, regels nog nalopen:** **SFR** (FR, sfr@sfradiologie.org), **FNO TSRM e PSTRP** (IT, federazione@tsrm.org).
+- **ANEMF** (Franse geneeskundestudenten): geen adres gevonden. **ÖRG** (AT, office@oerg.at): geen studenten- of linkpagina gevonden,
+  lage prioriteit.
+- Volgende: **DEGUM** vanaf 5 januari 2027. NL en India: geen nieuwe actie; de open items staan on hold. Social: niets gepost.
