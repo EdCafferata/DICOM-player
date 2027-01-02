@@ -2645,3 +2645,16 @@ geen flyer (vereniging). **Eerste contact**; niet nogmaals mailen zonder reactie
 - **ANEMF** (Franse geneeskundestudenten): geen adres gevonden. **ÖRG** (AT, office@oerg.at): geen studenten- of linkpagina gevonden,
   lage prioriteit.
 - Volgende: **DEGUM** vanaf 5 januari 2027. NL en India: geen nieuwe actie; de open items staan on hold. Social: niets gepost.
+
+### Run 2 januari 2027 — SFR Junior (Frankrijk) en ATARP-studenten (Portugal) ✅ gemaild
+Beide via het SMTP-script, 1-op-1, App Store (FR/PT, v2.2 gecontroleerd via de iTunes-lookup) + Google Play, niet diagnostisch, geen
+reclame of sponsoring, met afmeldregel, geen flyer (vereniging). **Eerste contact**; niet nogmaals mailen zonder reactie.
+- [x] **SFR Junior** (jonge radiologen binnen de Franse radiologievereniging) — **sfr@sfradiologie.org** (contactpagina; een eigen adres
+  staat niet op de SFR Junior-pagina), met het verzoek door te sturen. In het Frans. Geen verbod gezien op de contact- en SFR
+  Junior-pagina; de mentions légales niet gelezen. De SFR zelf dus niet ook nog mailen.
+- [x] **ATARP** (Portugese vereniging van radiologisch laboranten), studentengroep — **nimera@atarp.pt** (contactpagina: "Grupo de
+  Estudantes da ATARP"). In het Portugees (eerste Portugese mail). Geen verbod gezien op de contactpagina. geral@atarp.pt dus niet ook mailen.
+- **Kandidaten, regels nog nalopen:** **SIRM** (IT, segreteria@sirm.org; heeft een Consulta dei Giovani Radiologi), **AETR** (ES,
+  asociacion@aetr.net), **ACTEDI** (Catalonië, actedi@actedi.cat; werkt samen met SERAM, dus eerst een reactie daar afwachten).
+- **Afgevallen:** **FNO TSRM e PSTRP** (IT): overkoepelende beroepsorde, geen vereniging met studenten- of linkpagina.
+- Volgende: **DEGUM** vanaf 5 januari 2027. NL en India: geen nieuwe actie; de open items staan on hold. Social: niets gepost.
